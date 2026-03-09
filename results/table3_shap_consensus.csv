@@ -1,0 +1,16 @@
+Feature,XGBoost Rank,Random Forest Rank,LightGBM Rank,Consensus Rank,Mean |SHAP| (XGBoost)
+worst perimeter,1,2,1,1.3333333333333333,0.897
+worst concave points,2,3,2,2.3333333333333335,0.7476
+mean concave points,4,4,3,3.6666666666666665,0.7022
+worst area,8,1,5,4.666666666666667,0.4875
+worst concavity,6,7,4,5.666666666666667,0.5626
+worst radius,7,5,9,7.0,0.5036
+worst texture,3,12,6,7.0,0.7223
+area error,5,10,8,7.666666666666667,0.6647
+mean texture,9,13,7,9.666666666666666,0.4191
+mean area,14,9,13,12.0,0.193
+worst symmetry,10,16,11,12.333333333333334,0.2649
+mean smoothness,11,20,10,13.666666666666666,0.2463
+worst smoothness,13,17,14,14.666666666666666,0.2153
+mean concavity,18,8,19,15.0,0.063
+radius error,16,15,15,15.333333333333334,0.1095

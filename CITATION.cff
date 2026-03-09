@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated publication."
+title: "Explainable Machine Learning for Breast Cancer Prediction in Resource-Constrained Settings"
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2025-01-01"
+repository-code: "https://github.com/[REPOSITORY_URL]"
+doi: "10.5281/zenodo.XXXXXXX"
+authors:
+  - name: "[Author Names Redacted for Peer Review]"
+preferred-citation:
+  type: article
+  title: "Explainable Machine Learning for Breast Cancer Prediction in Resource-Constrained Settings: A Multi-Algorithmic Framework Integrating SHAP-Based Transparency with Clinical Decision Support"
+  journal: "PLOS Digital Health"
+  year: 2025
+  doi: "10.1371/journal.pdig.XXXXXXX"
+  authors:
+    - name: "[Author Names Redacted for Peer Review]"

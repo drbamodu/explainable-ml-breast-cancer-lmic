@@ -1,0 +1,9 @@
+Model,Key Hyperparameters
+Logistic Regression,"C=1.0, penalty=l2, solver=lbfgs, max_iter=10000"
+Random Forest,"n_estimators=300, max_depth=10, min_samples_split=5, min_samples_leaf=2"
+XGBoost,"n_estimators=200, max_depth=5, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8, reg_alpha=0.0, reg_lambda=1.0"
+LightGBM,"n_estimators=200, max_depth=5, learning_rate=0.05, num_leaves=31"
+SVM,"C=10, gamma=scale, kernel=rbf, probability=True"
+Gradient Boosting,"n_estimators=200, max_depth=4, learning_rate=0.05, subsample=0.8"
+Decision Tree,"max_depth=5, min_samples_split=5"
+K-Nearest Neighbors,"n_neighbors=7, weights=distance, metric=minkowski"
